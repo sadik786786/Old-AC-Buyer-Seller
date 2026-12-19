@@ -310,7 +310,7 @@
         /* Hero Section */
         .hero {
             padding: 180px 0 120px;
-            background: linear-gradient(rgba(10, 25, 47, 0.85), rgba(10, 25, 47, 0.9)), 
+            background: linear-gradient(rgba(99, 100, 102, 0), rgba(149, 153, 160, 0)), 
                         url('./img/air.jpg');
             background-size: cover;
             background-position: center;
@@ -329,6 +329,7 @@
         .hero h1 {
             font-size: 3.8rem;
             margin-bottom: 25px;
+            color: white;
             line-height: 1.2;
         }
 
